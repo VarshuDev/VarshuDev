@@ -1,75 +1,153 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="346" viewBox="0 0 900 346" role="img" aria-label="A1Swaara: High-performance sovereign music streaming &amp; studio equalizer suite for Android and Windows PC. 320 kbps lossless audio, zero ads, synced lyrics, and offline playback.">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="396" viewBox="0 0 900 396" role="img" aria-label="A1Swaara: High-performance sovereign music streaming &amp; studio equalizer suite for Android and Windows PC. 320 kbps lossless audio, zero ads, synced lyrics, and offline playback.">
 <title>A1Swaara: High-performance sovereign music streaming &amp; studio equalizer suite for Android and Windows PC. 320 kbps lossless audio, zero ads, synced lyrics, and offline playback.</title>
 <defs>
 
-  <linearGradient id="featOrange" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#ff6a33"/>
-    <stop offset="55%" stop-color="#f74c1f"/>
-    <stop offset="100%" stop-color="#dc3516"/>
+  <linearGradient id="fCardBg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#111622"/>
+    <stop offset="100%" stop-color="#0b0e16"/>
   </linearGradient>
-  <clipPath id="featScene">
-    <path d="M 24,8 H 876 A 16,16 0 0 1 892,24 V 264 H 8 V 24 A 16,16 0 0 1 24,8 Z"/>
+  <linearGradient id="fRim" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#475569" stop-opacity="0.95"/>
+    <stop offset="45%" stop-color="#1e293b" stop-opacity="0.8"/>
+    <stop offset="100%" stop-color="#0f172a" stop-opacity="0.9"/>
+  </linearGradient>
+  <linearGradient id="fAccent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#818cf8"/>
+    <stop offset="50%" stop-color="#22d3ee"/>
+    <stop offset="100%" stop-color="#fb7185"/>
+  </linearGradient>
+  <filter id="fSh" x="-12%" y="-18%" width="124%" height="145%">
+    <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+  </filter>
+  <linearGradient id="featStage" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#ff6b35"/>
+    <stop offset="48%" stop-color="#f03e2f"/>
+    <stop offset="100%" stop-color="#a21caf"/>
+  </linearGradient>
+  <radialGradient id="featSpot1" cx="0.22" cy="0.18" r="0.58">
+    <stop offset="0%" stop-color="#fde047" stop-opacity="0.34"/>
+    <stop offset="100%" stop-color="#fde047" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="featSpot2" cx="0.88" cy="0.82" r="0.5">
+    <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.45"/>
+    <stop offset="100%" stop-color="#f43f5e" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="feqGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#fde047"/>
+    <stop offset="55%" stop-color="#fb923c"/>
+    <stop offset="100%" stop-color="#f43f5e"/>
+  </linearGradient>
+  <linearGradient id="progGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#fb923c"/>
+    <stop offset="100%" stop-color="#ec4899"/>
+  </linearGradient>
+  <clipPath id="featClip">
+    <path d="M 28,8 H 872 A 20,20 0 0 1 892,28 V 302 H 8 V 28 A 20,20 0 0 1 28,8 Z"/>
   </clipPath>
-  <filter id="paperShadow" x="-10%" y="-15%" width="125%" height="145%">
-    <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#450a0a" flood-opacity="0.32"/>
+  <filter id="backWinSh" x="-15%" y="-20%" width="130%" height="150%">
+    <feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#2e0428" flood-opacity="0.52"/>
+  </filter>
+  <filter id="frontCardSh" x="-15%" y="-20%" width="130%" height="150%">
+    <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#450a0a" flood-opacity="0.38"/>
   </filter>
 </defs>
 <style>
 
-  .sheet {
+  .f-front {
     transform-box: fill-box;
     transform-origin: center;
-    animation: floatSheet 6.5s ease-in-out infinite;
+    animation: floatFront 6.8s ease-in-out infinite;
   }
-  .orb {
-    animation: driftOrb 8s ease-in-out infinite;
+  .f-back {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: floatBack 7.6s ease-in-out infinite;
   }
-  @keyframes floatSheet {
-    0%, 100% { transform: rotate(-1.6deg) translateY(0px); }
-    50% { transform: rotate(-0.6deg) translateY(-5px); }
+  .feq {
+    transform-box: fill-box;
+    transform-origin: bottom center;
+    animation: feqBeat 1.5s ease-in-out infinite;
   }
-  @keyframes driftOrb {
-    0%, 100% { transform: translate(0px, 0px); opacity: 0.16; }
-    50% { transform: translate(14px, -8px); opacity: 0.25; }
+  .scrub { animation: scrubMove 9s ease-in-out infinite; }
+  @keyframes floatFront {
+    0%, 100% { transform: rotate(-1.8deg) translateY(0px); }
+    50% { transform: rotate(-0.8deg) translateY(-5px); }
+  }
+  @keyframes floatBack {
+    0%, 100% { transform: rotate(2.1deg) translateY(0px); }
+    50% { transform: rotate(1.1deg) translateY(4px); }
+  }
+  @keyframes feqBeat {
+    0%, 100% { transform: scaleY(0.42); }
+    50% { transform: scaleY(1); }
+  }
+  @keyframes scrubMove {
+    0%, 100% { transform: translateX(0px); }
+    50% { transform: translateX(74px); }
   }
 </style>
 
-  <!-- Card Frame -->
-  <rect x="8" y="8" width="884" height="330" rx="16" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
-  <!-- Vivid Editorial Scene -->
-  <g clip-path="url(#featScene)">
-    <rect x="8" y="8" width="884" height="256" fill="url(#featOrange)"/>
-    <circle class="orb" cx="120" cy="40" r="140" fill="#ffd6a5" fill-opacity="0.16"/>
-    <circle class="orb" cx="830" cy="240" r="170" fill="#7c1d0a" fill-opacity="0.22" style="animation-delay:-3s"/>
-    <!-- Decorative crisp dots -->
-    <g fill="#ffffff" fill-opacity="0.2">
-      <circle cx="54" cy="46" r="2.2"/><circle cx="72" cy="46" r="2.2"/><circle cx="90" cy="46" r="2.2"/>
-      <circle cx="54" cy="64" r="2.2"/><circle cx="72" cy="64" r="2.2"/><circle cx="90" cy="64" r="2.2"/>
-      <circle cx="810" cy="46" r="2.2"/><circle cx="828" cy="46" r="2.2"/><circle cx="846" cy="46" r="2.2"/>
+  <g filter="url(#fSh)">
+    <rect x="8" y="8" width="884" height="378" rx="20" fill="url(#fCardBg)"/>
+  </g>
+  <g clip-path="url(#featClip)">
+    <rect x="8" y="8" width="884" height="294" fill="url(#featStage)"/>
+    <rect x="8" y="8" width="884" height="294" fill="url(#featSpot1)"/>
+    <rect x="8" y="8" width="884" height="294" fill="url(#featSpot2)"/>
+    <circle cx="450" cy="156" r="190" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/><circle cx="450" cy="156" r="275" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/><circle cx="450" cy="156" r="360" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/><circle cx="450" cy="156" r="445" fill="none" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+    <!-- Top corner editorial badge -->
+    <rect x="34" y="28" width="136" height="24" rx="12" fill="#000000" fill-opacity="0.24" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/>
+    <circle cx="48" cy="40" r="3" fill="#fde047"/>
+    <text x="58" y="43.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" letter-spacing="1" fill="#ffffff">FLAGSHIP BUILD</text>
+
+    <!-- Back Plane: Dark Obsidian Audio Player Window -->
+    <g class="f-back" filter="url(#backWinSh)">
+      <rect x="526" y="34" width="326" height="226" rx="16" fill="#0f111a" fill-opacity="0.96" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1"/>
+      <circle cx="546" cy="52" r="4" fill="#fb7185"/>
+      <circle cx="560" cy="52" r="4" fill="#fbbf24"/>
+      <circle cx="574" cy="52" r="4" fill="#4ade80"/>
+      <text x="834" y="55" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#94a3b8">320 KBPS &#x00B7; LOSSLESS</text>
+      <line x1="544" y1="66" x2="834" y2="66" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+      <!-- Live EQ Deck -->
+      <rect x="578" y="86" width="186" height="74" rx="10" fill="#181b29" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+      <rect class="feq" x="594" y="132" width="6.5" height="16" rx="3.2" fill="url(#feqGrad)" style="animation-delay:-0.0s"/><rect class="feq" x="605" y="120" width="6.5" height="28" rx="3.2" fill="url(#feqGrad)" style="animation-delay:-0.14s"/><rect class="feq" x="616" y="126" width="6.5" height="22" rx="3.2" fill="url(#feqGrad)" style="animation-delay:-0.28s"/><rect class="feq" x="627" y="110" width="6.5" height="38" rx="3.2" fill="url(#feqGrad)" style="animation-delay:-0.42s"/><rect class="feq" x="638" y="122" width="6.5" height="26" rx="3.2" fill="url(#feqGrad)" style="animation-delay:-0.56s"/><rect class="feq" x="649" y="104" width="6.5" height="44" rx="3.2" fill="url(#feqGrad)" style="animation-delay:-0.7s"/><rect class="feq" x="660" y="114" width="6.5" height="34" rx="3.2" fill="url(#feqGrad)" style="animation-delay:-0.84s"/><rect class="feq" x="671" y="124" width="6.5" height="24" rx="3.2" fill="url(#feqGrad)" style="animation-delay:-0.98s"/><rect class="feq" x="682" y="108" width="6.5" height="40" rx="3.2" fill="url(#feqGrad)" style="animation-delay:-1.12s"/><rect class="feq" x="693" y="118" width="6.5" height="30" rx="3.2" fill="url(#feqGrad)" style="animation-delay:-1.26s"/><rect class="feq" x="704" y="130" width="6.5" height="18" rx="3.2" fill="url(#feqGrad)" style="animation-delay:-1.4s"/><rect class="feq" x="715" y="116" width="6.5" height="32" rx="3.2" fill="url(#feqGrad)" style="animation-delay:-1.54s"/><rect class="feq" x="726" y="124" width="6.5" height="24" rx="3.2" fill="url(#feqGrad)" style="animation-delay:-0.08s"/><rect class="feq" x="737" y="134" width="6.5" height="14" rx="3.2" fill="url(#feqGrad)" style="animation-delay:-0.22s"/>
+      <!-- Now Playing Metadata -->
+      <rect x="578" y="176" width="132" height="7" rx="3.5" fill="#f8fafc" fill-opacity="0.88"/>
+      <rect x="578" y="191" width="88" height="5.5" rx="2.7" fill="#94a3b8" fill-opacity="0.65"/>
+      <!-- Animated Progress Track -->
+      <rect x="578" y="216" width="186" height="4" rx="2" fill="#334155"/>
+      <rect x="578" y="216" width="98" height="4" rx="2" fill="url(#progGrad)"/>
+      <circle class="scrub" cx="634" cy="218" r="5" fill="#fde047"/>
+      <text x="578" y="238" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.8" fill="#94a3b8">10-BAND EQ</text>
+      <text x="764" y="238" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.8" fill="#fde047">SYNCED LYRICS</text>
     </g>
 
-    <!-- Tilted Cream Paper Mockup -->
-    <g class="sheet" filter="url(#paperShadow)">
-      <rect x="138" y="34" width="624" height="196" rx="14" fill="#fbfaf6" stroke="#ede7da" stroke-width="1"/>
-      <line x1="448" y1="54" x2="448" y2="210" stroke="#e9e2d4" stroke-width="1"/>
-      <!-- Left: Editorial excerpt -->
-      <text x="172" y="60" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#d9481f">FEATURED PROJECT</text>
-      <text x="170" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="-0.3" fill="#181615">High-performance sovereign</text><text x="170" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="-0.3" fill="#181615">music streaming &amp; studio</text><text x="170" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="-0.3" fill="#181615">equalizer suite for…</text>
-      <line x1="170" y1="160" x2="426" y2="160" stroke="#e9e2d4" stroke-width="1"/><line x1="170" y1="180" x2="426" y2="180" stroke="#e9e2d4" stroke-width="1"/><line x1="170" y1="200" x2="426" y2="200" stroke="#e9e2d4" stroke-width="1"/>
-      <!-- Right: Built with pills & CTA -->
-      <text x="468" y="59" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="0.8" fill="#78716c">BUILT WITH</text>
-      <rect x="468.0" y="74.0" width="74.8" height="23" rx="11.5" fill="#f4f1ea" stroke="#e4dfd4" stroke-width="1"/><circle cx="480.0" cy="85.5" r="3.6" fill="#7F52FF"/><text x="489.0" y="89.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e1b18">Kotlin</text><rect x="549.8" y="74.0" width="62.0" height="23" rx="11.5" fill="#f4f1ea" stroke="#e4dfd4" stroke-width="1"/><circle cx="561.8" cy="85.5" r="3.6" fill="#E34F26"/><text x="570.8" y="89.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e1b18">HTML</text><rect x="618.8" y="74.0" width="62.0" height="23" rx="11.5" fill="#f4f1ea" stroke="#e4dfd4" stroke-width="1"/><circle cx="630.8" cy="85.5" r="3.6" fill="#663399"/><text x="639.8" y="89.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e1b18">CSS</text><rect x="468.0" y="104.0" width="106.0" height="23" rx="11.5" fill="#f4f1ea" stroke="#e4dfd4" stroke-width="1"/><circle cx="480.0" cy="115.5" r="3.6" fill="#F7DF1E"/><text x="489.0" y="119.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e1b18">JavaScript</text>
-      <rect x="468" y="156" width="132" height="32" rx="8" fill="#181615"/>
-      <text x="534" y="176" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">View on GitHub</text>
-      <g transform="translate(614.00,165.00) scale(0.812)"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z" fill="#d97706"/></g>
-      <text x="632" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">4 stars</text>
+    <!-- Front Plane: Tilted Ivory Spec Sheet -->
+    <g class="f-front" filter="url(#frontCardSh)">
+      <rect x="34" y="72" width="510" height="192" rx="16" fill="#fcfbf7" stroke="#ffffff" stroke-width="1.5"/>
+      <line x1="308" y1="94" x2="308" y2="242" stroke="#e7dfd0" stroke-width="1"/>
+      <text x="58" y="100" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#e11d48">FEATURED ARCHITECTURE</text>
+      <text x="58" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="-0.3" fill="#181615">High-performance sovereign</text><text x="58" y="147" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="-0.3" fill="#181615">music streaming &amp; studio</text><text x="58" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="-0.3" fill="#181615">equalizer suite for…</text>
+      <line x1="58" y1="194" x2="294" y2="194" stroke="#e7dfd0" stroke-width="1"/><line x1="58" y1="214" x2="294" y2="214" stroke="#e7dfd0" stroke-width="1"/><line x1="58" y1="234" x2="294" y2="234" stroke="#e7dfd0" stroke-width="1"/>
+      <text x="326" y="100" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.2" font-weight="700" letter-spacing="0.9" fill="#78716c">BUILT WITH</text>
+      <rect x="326.0" y="114.0" width="71.6" height="22" rx="11" fill="#f3f0e8" stroke="#e2dcd0" stroke-width="1"/><circle cx="337.0" cy="125.0" r="3.4" fill="#7F52FF"/><text x="346.0" y="128.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#1c1917">Kotlin</text><rect x="403.6" y="114.0" width="62.0" height="22" rx="11" fill="#f3f0e8" stroke="#e2dcd0" stroke-width="1"/><circle cx="414.6" cy="125.0" r="3.4" fill="#E34F26"/><text x="423.6" y="128.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#1c1917">HTML</text><rect x="326.0" y="143.0" width="62.0" height="22" rx="11" fill="#f3f0e8" stroke="#e2dcd0" stroke-width="1"/><circle cx="337.0" cy="154.0" r="3.4" fill="#8B5CF6"/><text x="346.0" y="157.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#1c1917">CSS</text><rect x="394.0" y="143.0" width="102.0" height="22" rx="11" fill="#f3f0e8" stroke="#e2dcd0" stroke-width="1"/><circle cx="405.0" cy="154.0" r="3.4" fill="#F7DF1E"/><text x="414.0" y="157.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#1c1917">JavaScript</text>
+      <rect x="326" y="204" width="128" height="32" rx="9" fill="#181615"/>
+      <text x="390" y="224" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">View on GitHub</text>
+      <g transform="translate(466.00,213.00) scale(0.812)"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z" fill="#d97706"/></g>
+      <text x="484" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1c1917">4 stars</text>
     </g>
   </g>
-  <!-- Bottom Footer Bar -->
-  <line x1="8" y1="264" x2="892" y2="264" stroke="#21262d" stroke-width="1"/>
-  <rect x="28" y="282" width="34" height="34" rx="8.2" fill="#7F52FF"/><text x="45.0" y="304.4" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.0" font-weight="800" fill="#ffffff">KT</text>
-  <text x="74" y="297" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#f0f6fc">A1Swaara</text>
-  <text x="872" y="297" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#8b949e">View on GitHub &#x2197;</text>
-  <text x="74" y="317" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8b949e">High-performance sovereign music streaming &amp; studio equalizer suite for Android and Windows PC. 320 kbps lossless audio…</text>
+
+  <!-- Crisp Footer Deck -->
+  <line x1="8" y1="302" x2="892" y2="302" stroke="#1e2638" stroke-width="1"/>
+  <g><rect x="28" y="322" width="42" height="42" rx="11.8" fill="#7F52FF"/><rect x="28" y="322" width="42" height="21.0" rx="11.8" fill="#ffffff" fill-opacity="0.28"/><rect x="28.5" y="322.5" width="41" height="41" rx="11.3" fill="none" stroke="#ffffff" stroke-opacity="0.24" stroke-width="1"/><text x="49.0" y="349.3" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17.6" font-weight="800" fill="#ffffff">KT</text></g>
+  <text x="84" y="339" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="800" letter-spacing="-0.4" fill="#f8fafc">A1Swaara</text>
+  <clipPath id="fLangBar"><rect x="204" y="330" width="128" height="6" rx="3.0"/></clipPath><rect x="204" y="330" width="128" height="6" rx="3.0" fill="#1a2234"/><g clip-path="url(#fLangBar)"><rect x="204.0" y="330" width="121.0" height="6" fill="#7F52FF"/><rect x="325.0" y="330" width="3.5" height="6" fill="#E34F26"/><rect x="328.5" y="330" width="3.5" height="6" fill="#336791"/></g>
+  <text x="84" y="361" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8b98ae">High-performance sovereign music streaming &amp; studio equalizer suite for Android and Windows PC. 320 kbps…</text>
+  <!-- Right pill CTA -->
+  <rect x="748" y="325" width="124" height="36" rx="10" fill="#161c2a" stroke="#28324a" stroke-width="1"/>
+  <text x="810" y="348" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">Open Repo  &#x2197;</text>
+  <!-- Outer double-bevel rim -->
+  <rect x="8.5" y="8.5" width="883" height="377" rx="19.5" fill="none" stroke="url(#fRim)" stroke-width="1"/>
 
 </svg>

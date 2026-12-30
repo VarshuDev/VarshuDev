@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="142" viewBox="0 0 900 142" role="img" aria-label="Codebase Language Footprint">
+<title>Codebase Language Footprint</title>
+<defs>
+
+  <linearGradient id="skCardBg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#ffffff"/>
+    <stop offset="100%" stop-color="#f6f8fb"/>
+  </linearGradient>
+  <linearGradient id="skRim" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+    <stop offset="45%" stop-color="#d0d7e2" stop-opacity="0.8"/>
+    <stop offset="100%" stop-color="#b8c2d1" stop-opacity="0.9"/>
+  </linearGradient>
+  <linearGradient id="skAccent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#4f46e5"/>
+    <stop offset="50%" stop-color="#0891b2"/>
+    <stop offset="100%" stop-color="#e11d48"/>
+  </linearGradient>
+  <filter id="skSh" x="-12%" y="-18%" width="124%" height="145%">
+    <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.08"/>
+  </filter>
+  <clipPath id="skClip"><rect x="30" y="56" width="840" height="14" rx="7"/></clipPath>
+</defs>
+<style>
+
+</style>
+
+  <g filter="url(#skSh)">
+    <rect x="8" y="6" width="884" height="128" rx="18" fill="url(#skCardBg)"/>
+  </g>
+  <rect x="8.5" y="6.5" width="883" height="127" rx="17.5" fill="none" stroke="url(#skRim)" stroke-width="1"/>
+  <text x="30" y="37" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#0f172a">Codebase Language Footprint</text>
+  <text x="870" y="37" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="600" fill="#64748b">ACROSS 8 SHOWCASED REPOS</text>
+  <rect x="30" y="56" width="840" height="14" rx="7" fill="#e2e8f0"/>
+  <g clip-path="url(#skClip)"><rect x="30.0" y="56" width="428.0" height="14" fill="#7F52FF"/><rect x="458.0" y="56" width="281.3" height="14" fill="#3178C6"/><rect x="739.4" y="56" width="46.1" height="14" fill="#F7DF1E"/><rect x="785.5" y="56" width="44.5" height="14" fill="#8B5CF6"/><rect x="830.0" y="56" width="36.9" height="14" fill="#E34F26"/><rect x="866.9" y="56" width="3.1" height="14" fill="#336791"/></g>
+  <rect x="30.0" y="86" width="112.8" height="28" rx="14" fill="#f1f5f9" stroke="#d8e0ec" stroke-width="1"/><circle cx="44.0" cy="100" r="4" fill="#7F52FF"/><text x="54.0" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0f172a">Kotlin</text><text x="130.8" y="104" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="600" fill="#64748b">51.0%</text><rect x="152.8" y="86" width="140.0" height="28" rx="14" fill="#f1f5f9" stroke="#d8e0ec" stroke-width="1"/><circle cx="166.8" cy="100" r="4" fill="#3178C6"/><text x="176.8" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0f172a">TypeScript</text><text x="280.8" y="104" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="600" fill="#64748b">33.5%</text><rect x="302.8" y="86" width="133.2" height="28" rx="14" fill="#f1f5f9" stroke="#d8e0ec" stroke-width="1"/><circle cx="316.8" cy="100" r="4" fill="#F7DF1E"/><text x="326.8" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0f172a">JavaScript</text><text x="424.0" y="104" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="600" fill="#64748b">5.5%</text><rect x="446.0" y="86" width="92.0" height="28" rx="14" fill="#f1f5f9" stroke="#d8e0ec" stroke-width="1"/><circle cx="460.0" cy="100" r="4" fill="#8B5CF6"/><text x="470.0" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0f172a">CSS</text><text x="526.0" y="104" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="600" fill="#64748b">5.3%</text><rect x="548.0" y="86" width="92.4" height="28" rx="14" fill="#f1f5f9" stroke="#d8e0ec" stroke-width="1"/><circle cx="562.0" cy="100" r="4" fill="#E34F26"/><text x="572.0" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0f172a">HTML</text><text x="628.4" y="104" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="600" fill="#64748b">4.4%</text><rect x="650.4" y="86" width="106.0" height="28" rx="14" fill="#f1f5f9" stroke="#d8e0ec" stroke-width="1"/><circle cx="664.4" cy="100" r="4" fill="#336791"/><text x="674.4" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0f172a">PLpgSQL</text><text x="744.4" y="104" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="600" fill="#64748b">&lt;1%</text>
+
+</svg>

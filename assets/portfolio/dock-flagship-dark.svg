@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="74" viewBox="0 0 300 74" role="img" aria-label="A1Swaara">
+<title>A1Swaara</title>
+<defs>
+
+  <linearGradient id="dkflagshipCardBg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#111622"/>
+    <stop offset="100%" stop-color="#0b0e16"/>
+  </linearGradient>
+  <linearGradient id="dkflagshipRim" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#475569" stop-opacity="0.95"/>
+    <stop offset="45%" stop-color="#1e293b" stop-opacity="0.8"/>
+    <stop offset="100%" stop-color="#0f172a" stop-opacity="0.9"/>
+  </linearGradient>
+  <linearGradient id="dkflagshipAccent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#818cf8"/>
+    <stop offset="50%" stop-color="#22d3ee"/>
+    <stop offset="100%" stop-color="#fb7185"/>
+  </linearGradient>
+  <filter id="dkflagshipSh" x="-12%" y="-18%" width="124%" height="145%">
+    <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+  </filter>
+</defs>
+<style>
+
+</style>
+
+  <g filter="url(#dkflagshipSh)">
+    <rect x="7" y="8" width="285" height="56" rx="15" fill="url(#dkflagshipCardBg)"/>
+  </g>
+  <rect x="7.5" y="8.5" width="284" height="55" rx="14.5" fill="none" stroke="url(#dkflagshipRim)" stroke-width="1"/>
+  <rect x="31" y="22" width="28" height="28" rx="8" fill="#7F52FF"/><text x="45" y="40.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="800" fill="#ffffff">KT</text>
+  <text x="73" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#f8fafc">A1Swaara</text>
+  <text x="73" y="49" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#8b98ae">Flagship suite</text>
+  <text x="270" y="41" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#8b98ae">&#x2197;</text>
+
+</svg>
