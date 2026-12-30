@@ -1,0 +1,39 @@
+name: Refresh Portfolio README
+
+on:
+  schedule:
+    # Daily at 06:00 UTC (11:30 IST) — refreshes live stars, repo counts & push dates
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-portfolio:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Regenerate portfolio SVGs and README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_portfolio.py
+
+      - name: Commit and push if updated
+        run: |
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/portfolio/
+          if git diff --staged --quiet; then
+            echo "Portfolio SVGs already up to date."
+          else
+            git commit -m "chore(portfolio): refresh live GitHub stats & SVG cards [skip ci]"
+            git push
+          fi
